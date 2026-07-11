@@ -7,12 +7,19 @@
 
 }
 
-#navbar{
+.navbar{
        height: 20px;
        width: 800px;
        background-color: #0f1111;
        color: rgb(229, 164, 164);
 }
+
+#Amazon_logo{
+      background-image: url(Amazon_logo.png);
+      height: 50px;
+      width: 100px;      
+
+}    
 
 #logo{
       font-size: 12px;
