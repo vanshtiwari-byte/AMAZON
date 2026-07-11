@@ -3,13 +3,14 @@
       text-decoration: none;
       font-family: Arial;
       /* margin: 0px; */
+      border: border-box;
 
 }
 
 #navbar{
        height: 20px;
        width: 800px;
-       background-color: rgb(31, 36, 60);
+       background-color: #0f1111;
        color: rgb(229, 164, 164);
 }
 
