@@ -46,7 +46,7 @@ button{
 
 .navbar2{
       height: 10px;
-      width: 8000px;
+      width: 800px;
       background-color: black;
       font-size: x-small;
       margin-right: 10px;
@@ -83,10 +83,10 @@ a{
 }
 
 #foot{
-      height: 100px;
-      width: 500px;
-      background-color: aqua;
-      color: black;
+      height: 300px;
+      width: 800px;
+      background-color: #232f3e;
+      color: rgb(255, 255, 255);
 
 }
 
