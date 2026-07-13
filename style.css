@@ -7,6 +7,11 @@
 
 }
 
+#body{
+      border: 0px;
+      margin: 0px;
+}
+
 .navbar{
        height: 35px;
        width: 800px;
